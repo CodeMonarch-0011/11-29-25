@@ -100,10 +100,6 @@ ul {
   text-align: center;
 }
 
-.personal-life {
-  /* align-items: flex-start; */
-}
-
 .personal-life-txt {
   display: flex;
   flex-direction: column;
@@ -313,13 +309,6 @@ ul {
   color: white;
 }
 
-.rise-to-prominence-hdr,
-.looking-ahead-hdr,
-.film-work-hdr,
-.legacy-hdr {
-  /* color: white; */
-}
-
 .rise-to-prominence-list {
   display: flex;
   flex-direction: column;
@@ -471,11 +460,6 @@ ul {
 
 .film-work-list-card-txt {
   width: 100%;
-}
-
-.personal-life-hdr,
-.filmography-hdr {
-  /* color: white; */
 }
 
 .personal-life-txt {
